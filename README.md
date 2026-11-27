@@ -14,11 +14,11 @@ Bot Discord untuk layanan top-up game **KoinKilat**. Bot menjawab FAQ otomatis d
 ## Menjalankan Bot
 1. Pasang library:
    `pip install -r requirements.txt`
-2. Isi `.env` dengan token bot dan ID channel spesialis.
+2. Salin `.env.example` menjadi `.env`, lalu isi `DISCORD_TOKEN` dengan token bot kamu.
 3. Jalankan:
    `python bot.py`
 
 ## Panduan Admin
-* **Lihat Laporan:** Cek channel spesialis atau lihat tabel `tickets` di database.
-* **Tandai Selesai:** Ubah status tiket jadi `resolved` setelah beres.
+* **Lihat Laporan:** Gunakan `/tickets` atau cek tabel `tickets` di database `koinkilat.db`.
+* **Tandai Selesai:** Gunakan `/selesai` untuk mengubah status tiket jadi `resolved` setelah beres.
 * **Tambah FAQ:** Edit `faq.json`, lalu nyalakan ulang bot.
